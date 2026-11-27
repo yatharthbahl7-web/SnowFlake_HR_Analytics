@@ -1,0 +1,9 @@
+employee_id,first_name,last_name,department,job_title,city,annual_salary,hire_date,employment_status,effective_date
+1001,Avery,Morgan,Engineering,Senior Software Engineer,Detroit,100000,2022-02-02,ACTIVE,2026-11-26
+1002,Jordan,Reed,Finance,Financial Analyst,New York,74000,2023-03-03,ACTIVE,2026-11-26
+1003,Taylor,Brooks,HR,HR Specialist,Austin,72000,2024-04-04,ACTIVE,2026-11-26
+1004,Casey,Bennett,Data,Data Analyst,Seattle,74000,2025-05-05,ACTIVE,2026-11-26
+1005,Riley,Chen,Sales,Account Executive,Denver,72000,2021-06-06,ACTIVE,2026-11-26
+1006,Morgan,Patel,Data,Data Analyst,Boston,78500,2022-07-07,ACTIVE,2026-11-26
+1031,Ellis,Moore,Engineering,Software Engineer,Detroit,87500,2026-11-26,ACTIVE,2026-11-26
+1032,Remy,Jackson,Finance,Financial Analyst,Chicago,74000,2026-11-26,ACTIVE,2026-11-26

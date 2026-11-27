@@ -1,0 +1,9 @@
+employee_id,first_name,last_name,department,job_title,city,annual_salary,hire_date,employment_status,effective_date
+1001,Avery,Morgan,Engineering,Senior Software Engineer,Seattle,100000,2022-02-02,ACTIVE,2026-11-27
+1007,Alex,Rivera,Engineering,Software Engineer,Detroit,90000,2023-08-08,TERMINATED,2026-11-27
+1008,Jamie,Nguyen,Finance,Senior Financial Analyst,Chicago,90000,2024-09-09,ACTIVE,2026-11-27
+1009,Cameron,Ellis,Operations,Operations Analyst,Austin,72000,2025-10-10,ACTIVE,2026-11-27
+1002,Jordan,Reed,Finance,Financial Analyst,New York,74000,2023-03-03,ACTIVE,2026-11-27
+1031,Ellis,Moore,Engineering,Software Engineer,Detroit,87500,2026-11-26,ACTIVE,2026-11-27
+1033,Ari,White,HR,HR Specialist,Austin,69500,2026-11-27,ACTIVE,2026-11-27
+1034,Noel,Harris,Operations,Operations Analyst,Seattle,74000,2026-11-27,ACTIVE,2026-11-27
